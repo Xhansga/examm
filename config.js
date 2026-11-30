@@ -10,5 +10,5 @@ window.EXAM_CONFIG = {
   maxViolations: 3,           // setelah batas ini layar terkunci
   autoFinishOnSubmit: true,   // otomatis selesai saat form terdeteksi terkirim
   // Opsional: URL Google Apps Script (lihat README) untuk merekam log ke Google Sheet
-  logEndpoint: ""
+  logEndpoint: "https://script.google.com/macros/s/AKfycbxEhbV6MO7OrbMCCUzye7d7DSqeEWXyayTLlQ2XABkf7gC3OtLtN7gc5lXWP1wEAb-7/exec"
 };

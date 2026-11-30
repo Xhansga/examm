@@ -3,7 +3,7 @@ window.EXAM_CONFIG = {
   title: "Sumatif Akhir Semester",
   school: "SMK GRafika Bina Media",
   // Link Google Form: buka form > Kirim > ikon "<>" (Sematkan HTML) > salin URL di src="..."
-  formUrl: "https://docs.google.com/forms/d/e/ISI_ID_FORM_ANDA/viewform",
+  formUrl: "https://docs.google.com/forms/d/e/1FAIpQLSc6uiWFCfpoPbVhPTv6eEaKvJsj0SpKJP1Ztz0qDDrvhK5Pgw/viewform?usp=header",
   examToken: "MPKK2026",     // token yang dibagikan pengawas ke peserta
   adminPin: "123456",         // PIN pengawas untuk membuka kunci peserta
   durationMinutes: 60,        // durasi ujian

@@ -8,6 +8,7 @@ window.EXAM_CONFIG = {
   adminPin: "123456",         // PIN pengawas untuk membuka kunci peserta
   durationMinutes: 70,        // durasi ujian
   maxViolations: 2,           // setelah batas ini layar terkunci
+  showScoreAfterSubmit: true,
   autoFinishOnSubmit: true,   // otomatis selesai saat form terdeteksi terkirim
   // Opsional: URL Google Apps Script (lihat README) untuk merekam log ke Google Sheet
   logEndpoint: "https://script.google.com/macros/s/AKfycbxEhbV6MO7OrbMCCUzye7d7DSqeEWXyayTLlQ2XABkf7gC3OtLtN7gc5lXWP1wEAb-7/exec"

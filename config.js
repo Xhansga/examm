@@ -1,6 +1,6 @@
 // ====== KONFIGURASI UJIAN (edit file ini saja) ======
 window.EXAM_CONFIG = {
-  title: "Sumatif Akhir Semester",
+  title: "SAS BAHASA INDONESIA",
   school: "SMK Grafika Bina Media",
   // Link Google Form: buka form > Kirim > ikon "<>" (Sematkan HTML) > salin URL di src="..."
   formUrl: "https://forms.gle/Jn72TcZ7W3vP5dzT6",

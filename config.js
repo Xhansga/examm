@@ -4,7 +4,7 @@ window.EXAM_CONFIG = {
   school: "SMK Grafika Bina Media",
   // Link Google Form: buka form > Kirim > ikon "<>" (Sematkan HTML) > salin URL di src="..."
   formUrl: "https://forms.gle/Jn72TcZ7W3vP5dzT6",
-  examToken: "MPKK2026",     // token yang dibagikan pengawas ke peserta
+  examToken: "BINDOX",     // token yang dibagikan pengawas ke peserta
   adminPin: "123456",         // PIN pengawas untuk membuka kunci peserta
   durationMinutes: 60,        // durasi ujian
   maxViolations: 2,           // setelah batas ini layar terkunci
